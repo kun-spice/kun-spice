@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUN SPICE スパイス図鑑</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <img class="lamp" src="images/lamp.png" alt="">
+  <div class="brand">KUN SPICE</div>
+  <h1>スパイス図鑑</h1>
+  <p class="lead">瓶のラベルのQRコードから開く、スパイスごとの情報ページ。使い方・量の目安・相性・使うレシピを、瓶の前でそのまま確認できます。</p>
+  <div class="chips">
+    <span class="chip">全 70 枠のエントリ</span>
+    <span class="chip">所有 50 種・58 本＋冷凍1種</span>
+    <span class="chip">うち購入予定 20 枠</span>
+    <span class="chip">番号 01〜70・8グループ</span>
+    <span class="chip">番号表 2026-11-29 改訂準拠（分類順・欠番方式）</span>
+  </div>
+</header>
+<div class="wrap">
+  <div class="toolbar">
+    <form class="search-row" id="searchForm" role="search">
+      <input type="search" id="searchBox" placeholder="スパイス名・別名・番号で探す（例：クミン、01、ジーラ）" autocomplete="off">
+      <button type="submit">検索</button>
+    </form>
+    <form class="num-open" id="numForm">
+      <label for="numBox">瓶の番号で開く</label>
+      <input id="numBox" inputmode="numeric" placeholder="例：05" autocomplete="off">
+      <button type="submit">開く</button>
+      <span class="msg" id="numMsg"></span>
+    </form>
+    <div class="group-chips" id="groupChips">
+      <button class="gchip" data-filter="" aria-pressed="true">すべて</button><button class="gchip" data-filter="base" aria-pressed="false">ベース</button><button class="gchip" data-filter="sweet" aria-pressed="false">甘い香り</button><button class="gchip" data-filter="fresh" aria-pressed="false">爽やか・ハーブ</button><button class="gchip" data-filter="hot" aria-pressed="false">辛味</button><button class="gchip" data-filter="color" aria-pressed="false">色</button><button class="gchip" data-filter="sour" aria-pressed="false">酸味</button><button class="gchip" data-filter="herb" aria-pressed="false">ハーブ</button><button class="gchip" data-filter="blend" aria-pressed="false">ブレンド</button>
+    </div>
+  </div>
+  <main id="listMain">
+<section class="group-section" data-section="base">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(90,58,38)"></span>
+    <h2>ベース</h2><span class="gen">BASE</span>
+    <span class="gcount">20種（うち購入予定7）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-01.html" data-group="base" data-search="cumin クミン kun 01 01 ジーラ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 01 ・ ベース</span>
+  <img src="images/kun-01.jpg" alt="クミン" loading="lazy">
+  <span class="cbody">
+    <span class="en">CUMIN</span>
+    <span class="ja">クミン</span>
+    <span class="role">カレーの香りの軸。土っぽい香ばしさで全体を引き締める</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(90,58,38);color:#fff;border-color:transparent">KUN 01-H ラベル</span><span class="badge" style="background:rgb(219,212,208);color:rgb(62,40,25);border-color:rgb(90,58,38)">KUN 01-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-02.html" data-group="base" data-search="coriander コリアンダーシード kun 02 02 ダニヤ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 02 ・ ベース</span>
+  <img src="images/kun-02.jpg" alt="コリアンダーシード" loading="lazy">
+  <span class="cbody">
+    <span class="en">CORIANDER</span>
+    <span class="ja">コリアンダーシード</span>
+    <span class="role">カレーの土台。香りの量を稼ぐ主役で、他のスパイス同士をつなぐ</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(90,58,38);color:#fff;border-color:transparent">KUN 02-H ラベル</span><span class="badge" style="background:rgb(219,212,208);color:rgb(62,40,25);border-color:rgb(90,58,38)">KUN 02-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-03.html" data-group="base" data-search="yellow mustard マスタードシード（黄） kun 03 03 イエローマスタード ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 03 ・ ベース</span>
+  <img src="images/kun-03.jpg" alt="マスタードシード（黄）" loading="lazy">
+  <span class="cbody">
+    <span class="en">YELLOW MUSTARD</span>
+    <span class="ja">マスタードシード（黄）</span>
+    <span class="role">テンパリングの先頭役。油に香ばしさと軽い辛みを移す</span>
+    <span class="badges"><span class="badge">KUN 03 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-04.html" data-group="base" data-search="black mustard マスタードシード（黒） kun 04 04 ブラウンマスタード ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 04 ・ ベース</span>
+  <img src="images/kun-04.jpg" alt="マスタードシード（黒）" loading="lazy">
+  <span class="cbody">
+    <span class="en">BLACK MUSTARD</span>
+    <span class="ja">マスタードシード（黒）</span>
+    <span class="role">インド・ベンガル料理のテンパリングの本命。鋭い辛みと香ばしさ</span>
+    <span class="badges"><span class="badge">KUN 04 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-05.html" data-group="base" data-search="fenugreek フェヌグリーク kun 05 05 メティ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 05 ・ ベース</span>
+  <img src="images/kun-05.jpg" alt="フェヌグリーク" loading="lazy">
+  <span class="cbody">
+    <span class="en">FENUGREEK</span>
+    <span class="ja">フェヌグリーク</span>
+    <span class="role">ほろ苦さと、メープルのような甘い香りの隠し味</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(90,58,38);color:#fff;border-color:transparent">KUN 05-H ラベル</span><span class="badge" style="background:rgb(219,212,208);color:rgb(62,40,25);border-color:rgb(90,58,38)">KUN 05-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-06.html" data-group="base" data-search="nigella ニゲラ kun 06 06 カロンジ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 06 ・ ベース</span>
+  <img src="images/kun-06.jpg" alt="ニゲラ" loading="lazy">
+  <span class="cbody">
+    <span class="en">NIGELLA</span>
+    <span class="ja">ニゲラ</span>
+    <span class="role">香りのアクセント。ほのかな苦みと深みを足す</span>
+    <span class="badges"><span class="badge">KUN 06 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-07.html" data-group="base" data-search="ajwain アジョワン kun 07 07 カロムシード ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 07 ・ ベース</span>
+  <img src="images/kun-07.jpg" alt="アジョワン" loading="lazy">
+  <span class="cbody">
+    <span class="en">AJWAIN</span>
+    <span class="ja">アジョワン</span>
+    <span class="role">粉ものと豆料理の香り役。消化を助けるスパイスとして知られる</span>
+    <span class="badges"><span class="badge">KUN 07 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし（少し刺激） <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-08.html" data-group="base" data-search="hing ヒング kun 08 08 アサフェティダ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 08 ・ ベース</span>
+  <img src="images/kun-08.jpg" alt="ヒング" loading="lazy">
+  <span class="cbody">
+    <span class="en">HING</span>
+    <span class="ja">ヒング</span>
+    <span class="role">豆料理の香りの土台。玉ねぎ・にんにくの代わりになる旨みの香り</span>
+    <span class="badges"><span class="badge">KUN 08 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-09.html" data-group="base" data-search="black cardamom ブラックカルダモン kun 09 09 大カルダモン ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 09 ・ ベース</span>
+  <img src="images/kun-09.jpg" alt="ブラックカルダモン" loading="lazy">
+  <span class="cbody">
+    <span class="en">BLACK CARDAMOM</span>
+    <span class="ja">ブラックカルダモン</span>
+    <span class="role">煮込みに燻したような深い香りを付ける</span>
+    <span class="badges"><span class="badge">KUN 09 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-10.html" data-group="base" data-search="garlic flakes あらびきガーリック kun 10 10  ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 10 ・ ベース</span>
+  <img src="images/kun-10.jpg" alt="あらびきガーリック" loading="lazy">
+  <span class="cbody">
+    <span class="en">GARLIC FLAKES</span>
+    <span class="ja">あらびきガーリック</span>
+    <span class="role">にんにくの旨みと香りを手軽に足す土台役</span>
+    <span class="badges"><span class="badge">KUN 10 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-11.html" data-group="base" data-search="ginger powder ジンジャーパウダー kun 11 11 乾燥生姜 ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 11 ・ ベース</span>
+  <img src="images/kun-11.jpg" alt="ジンジャーパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">GINGER POWDER</span>
+    <span class="ja">ジンジャーパウダー</span>
+    <span class="role">温かみのある辛さと香り。煮込みと焼き菓子の両方に</span>
+    <span class="badges"><span class="badge">KUN 11 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-12.html" data-group="base" data-search="black salt ブラックソルト kun 12 12 カラナマック ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 12 ・ ベース</span>
+  <img src="images/kun-12.jpg" alt="ブラックソルト" loading="lazy">
+  <span class="cbody">
+    <span class="en">BLACK SALT</span>
+    <span class="ja">ブラックソルト</span>
+    <span class="role">硫黄のような香りで「卵っぽさ」と旨みを足す塩</span>
+    <span class="badges"><span class="badge">KUN 12 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-13.html" data-group="base" data-search="galangal ガランガル kun 13 13 カー、南姜 ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 13 ・ ベース</span>
+  <img src="images/kun-13.jpg" alt="ガランガル" loading="lazy">
+  <span class="cbody">
+    <span class="en">GALANGAL</span>
+    <span class="ja">ガランガル</span>
+    <span class="role">東南アジアのスープと煮込みの香りの芯</span>
+    <span class="badges"><span class="badge">KUN 13 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし（清涼な刺激） <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-14.html" data-group="base" data-search="onion powder オニオンパウダー kun 14 14  ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 14 ・ ベース</span>
+  <img src="images/kun-14.jpg" alt="オニオンパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">ONION POWDER</span>
+    <span class="ja">オニオンパウダー</span>
+    <span class="role">生の玉ねぎの甘みと旨みを凝縮した粉末。みじん切りにして炒める手間なく、料理にコクを足せる</span>
+    <span class="badges"><span class="badge">KUN 14 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-15.html" data-group="base" data-search="radhuni ラードゥーニ kun 15 15  ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 15 ・ ベース</span>
+  <img src="images/kun-15.jpg" alt="ラードゥーニ" loading="lazy">
+  <span class="cbody">
+    <span class="en">RADHUNI</span>
+    <span class="ja">ラードゥーニ</span>
+    <span class="role">バングラデシュ（ベンガル料理）の要のスパイス。野生セロリの種で、セロリとパセリを合わせたような香り。ベンガルの五種混合「パンチフォロン」の一員でもある</span>
+    <span class="badges"><span class="badge">KUN 15 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-16.html" data-group="base" data-search="shahi jeera シャヒジーラ kun 16 16 ブラッククミン ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 16 ・ ベース</span>
+  <img src="images/kun-16.jpg" alt="シャヒジーラ" loading="lazy">
+  <span class="cbody">
+    <span class="en">SHAHI JEERA</span>
+    <span class="ja">シャヒジーラ</span>
+    <span class="role">ブラッククミン。通常のクミンより細く、甘く繊細な香り。ビリヤニやカバブを格上げする高級スパイス</span>
+    <span class="badges"><span class="badge">KUN 16 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-17.html" data-group="base" data-search="kalpasi カルパシ kun 17 17 ブラックストーンフラワー ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 17 ・ ベース</span>
+  <img src="images/kun-17.jpg" alt="カルパシ" loading="lazy">
+  <span class="cbody">
+    <span class="en">KALPASI</span>
+    <span class="ja">カルパシ</span>
+    <span class="role">ブラックストーンフラワー。岩に生える地衣類で、スモーキーで土っぽい独特の香りを持つ。チェティナード料理の要</span>
+    <span class="badges"><span class="badge">KUN 17 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-18.html" data-group="base" data-search="poppy seed ケシの実 kun 18 18 ポスト ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 18 ・ ベース</span>
+  <img src="images/kun-18.jpg" alt="ケシの実" loading="lazy">
+  <span class="cbody">
+    <span class="en">POPPY SEED</span>
+    <span class="ja">ケシの実</span>
+    <span class="role">白いポピーシード。ナッツのようなコクと、料理にとろみをつける働きがある</span>
+    <span class="badges"><span class="badge">KUN 18 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-19.html" data-group="base" data-search="candlenut キャンドルナッツ kun 19 19 クミリ ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 19 ・ ベース</span>
+  <img src="images/kun-19.jpg" alt="キャンドルナッツ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CANDLENUT</span>
+    <span class="ja">キャンドルナッツ</span>
+    <span class="role">クミリとも呼ばれる油分の多いナッツ。ソースにとろみとコクを与える、マレーシア・インドネシア料理の土台</span>
+    <span class="badges"><span class="badge">KUN 19 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-20.html" data-group="base" data-search="kencur ケンチュール kun 20 20 小ガランガル ベース">
+  <span class="band" style="background:rgb(90,58,38)">KUN 20 ・ ベース</span>
+  <img src="images/kun-20.jpg" alt="ケンチュール" loading="lazy">
+  <span class="cbody">
+    <span class="en">KENCUR</span>
+    <span class="ja">ケンチュール</span>
+    <span class="role">小ガランガル。爽やかで少し薬草のような香りが特徴で、インドネシア料理の要</span>
+    <span class="badges"><span class="badge">KUN 20 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="sweet">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(122,44,54)"></span>
+    <h2>甘い香り</h2><span class="gen">SWEET AROMA</span>
+    <span class="gcount">10種（うち購入予定1）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-21.html" data-group="sweet" data-search="green cardamom グリーンカルダモン kun 21 21 エライチ 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 21 ・ 甘い香り</span>
+  <img src="images/kun-21.jpg" alt="グリーンカルダモン" loading="lazy">
+  <span class="cbody">
+    <span class="en">GREEN CARDAMOM</span>
+    <span class="ja">グリーンカルダモン</span>
+    <span class="role">爽やかで上品な香りの主役。高級感と甘さを添える</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 21-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 21-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-22.html" data-group="sweet" data-search="cinnamon シナモン kun 22 22 桂皮（けいひ） 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 22 ・ 甘い香り</span>
+  <img src="images/kun-22.jpg" alt="シナモン" loading="lazy">
+  <span class="cbody">
+    <span class="en">CINNAMON</span>
+    <span class="ja">シナモン</span>
+    <span class="role">甘い香りの代表。煮込みに深さと華やかさを出す</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 22-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 22-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-23.html" data-group="sweet" data-search="star anise スターアニス kun 23 23 八角（はっかく） 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 23 ・ 甘い香り</span>
+  <img src="images/kun-23.jpg" alt="スターアニス" loading="lazy">
+  <span class="cbody">
+    <span class="en">STAR ANISE</span>
+    <span class="ja">スターアニス</span>
+    <span class="role">甘い香りと深み。中華系の煮込みの顔になる香り</span>
+    <span class="badges"><span class="badge">KUN 23 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-24.html" data-group="sweet" data-search="clove クローブ kun 24 24 丁子（ちょうじ） 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 24 ・ 甘い香り</span>
+  <img src="images/kun-24.jpg" alt="クローブ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CLOVE</span>
+    <span class="ja">クローブ</span>
+    <span class="role">甘く強い香りと深み。少量で料理の輪郭を締める</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 24-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 24-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-25.html" data-group="sweet" data-search="allspice オールスパイス kun 25 25 ピメント 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 25 ・ 甘い香り</span>
+  <img src="images/kun-25.jpg" alt="オールスパイス" loading="lazy">
+  <span class="cbody">
+    <span class="en">ALLSPICE</span>
+    <span class="ja">オールスパイス</span>
+    <span class="role">シナモン・クローブ・ナツメグを合わせたような複合の香りを1つで</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 25-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 25-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-26.html" data-group="sweet" data-search="fennel フェンネルシード kun 26 26 ウイキョウ 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 26 ・ 甘い香り</span>
+  <img src="images/kun-26.jpg" alt="フェンネルシード" loading="lazy">
+  <span class="cbody">
+    <span class="en">FENNEL</span>
+    <span class="ja">フェンネルシード</span>
+    <span class="role">甘く清涼感のある香り。重い料理を軽くする</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 26-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 26-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-27.html" data-group="sweet" data-search="mace メース kun 27 27 メイス 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 27 ・ 甘い香り</span>
+  <img src="images/kun-27.jpg" alt="メース" loading="lazy">
+  <span class="cbody">
+    <span class="en">MACE</span>
+    <span class="ja">メース</span>
+    <span class="role">ナツメグより繊細で華やかな香り役。乳製品と好相性</span>
+    <span class="badges"><span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">KUN 27-H ラベル</span><span class="badge" style="background:rgb(225,210,212);color:rgb(62,40,25);border-color:rgb(122,44,54)">KUN 27-P ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-28.html" data-group="sweet" data-search="nutmeg ナツメグ kun 28 28 肉荳蔻（にくずく） 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 28 ・ 甘い香り</span>
+  <img src="images/kun-28.jpg" alt="ナツメグ" loading="lazy">
+  <span class="cbody">
+    <span class="en">NUTMEG</span>
+    <span class="ja">ナツメグ</span>
+    <span class="role">甘く温かい香り。肉の臭みを消して深みを出す</span>
+    <span class="badges"><span class="badge">KUN 28 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-29.html" data-group="sweet" data-search="anise アニス kun 29 29 アニスシード 甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 29 ・ 甘い香り</span>
+  <img src="images/kun-29.jpg" alt="アニス" loading="lazy">
+  <span class="cbody">
+    <span class="en">ANISE</span>
+    <span class="ja">アニス</span>
+    <span class="role">甘い香りの役。チャイや焼き菓子、煮込みに甘みのある香りを付ける</span>
+    <span class="badges"><span class="badge">KUN 29 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-30.html" data-group="sweet" data-search="thai cardamom タイカルダモン kun 30 30  甘い香り">
+  <span class="band" style="background:rgb(122,44,54)">KUN 30 ・ 甘い香り</span>
+  <img src="images/kun-30.jpg" alt="タイカルダモン" loading="lazy">
+  <span class="cbody">
+    <span class="en">THAI CARDAMOM</span>
+    <span class="ja">タイカルダモン</span>
+    <span class="role">丸くて白っぽい莢が特徴のカルダモン。グリーンカルダモンより樟脳のような清涼感のある香り</span>
+    <span class="badges"><span class="badge">KUN 30 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="fresh">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(74,102,60)"></span>
+    <h2>爽やか・ハーブ</h2><span class="gen">FRESH &amp; HERB</span>
+    <span class="gcount">6種（うち購入予定3）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-31.html" data-group="fresh" data-search="bay leaf ローリエ kun 31 31 ベイリーフ 爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 31 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-31.jpg" alt="ローリエ" loading="lazy">
+  <span class="cbody">
+    <span class="en">BAY LEAF</span>
+    <span class="ja">ローリエ</span>
+    <span class="role">煮込みの香りの下支え。肉の臭みを消してスープを整える</span>
+    <span class="badges"><span class="badge">KUN 31 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-32.html" data-group="fresh" data-search="curry leaf カレーリーフ kun 32 32 カリーパッタ 爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 32 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-32.jpg" alt="カレーリーフ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CURRY LEAF</span>
+    <span class="ja">カレーリーフ</span>
+    <span class="role">南インド料理のタルカの香りの主役。油に香りを移して料理の土台にする</span>
+    <span class="badges"><span class="badge">KUN 32 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-33.html" data-group="fresh" data-search="caraway キャラウェイ kun 33 33 キャラウェイシード 爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 33 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-33.jpg" alt="キャラウェイ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CARAWAY</span>
+    <span class="ja">キャラウェイ</span>
+    <span class="role">パンと煮込みの香り役。消化を助けるスパイスとしても知られる</span>
+    <span class="badges"><span class="badge">KUN 33 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし（ほのかな刺激） <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-34.html" data-group="fresh" data-search="tejpatta テージパッタ kun 34 34 インド月桂樹の葉 爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 34 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-34.jpg" alt="テージパッタ" loading="lazy">
+  <span class="cbody">
+    <span class="en">TEJPATTA</span>
+    <span class="ja">テージパッタ</span>
+    <span class="role">インド月桂樹の葉。縦に走る三本の平行な葉脈が目印で、シナモンに近い甘い香りがある</span>
+    <span class="badges"><span class="badge">KUN 34 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-35.html" data-group="fresh" data-search="kaffir lime leaf バイマックルー kun 35 35 コブミカンの葉 爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 35 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-35.jpg" alt="バイマックルー" loading="lazy">
+  <span class="cbody">
+    <span class="en">KAFFIR LIME LEAF</span>
+    <span class="ja">バイマックルー</span>
+    <span class="role">コブミカンの葉。8の字型の二重になった葉と、強い柑橘の香りが特徴。タイ料理に欠かせない</span>
+    <span class="badges"><span class="badge">KUN 35 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-36.html" data-group="fresh" data-search="salam leaf サラムリーフ kun 36 36  爽やか・ハーブ">
+  <span class="band" style="background:rgb(74,102,60)">KUN 36 ・ 爽やか・ハーブ</span>
+  <img src="images/kun-36.jpg" alt="サラムリーフ" loading="lazy">
+  <span class="cbody">
+    <span class="en">SALAM LEAF</span>
+    <span class="ja">サラムリーフ</span>
+    <span class="role">インドネシアの月桂樹の葉。ほのかに甘く、お茶のような穏やかな香り</span>
+    <span class="badges"><span class="badge">KUN 36 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="hot">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(158,46,36)"></span>
+    <h2>辛味</h2><span class="gen">HEAT</span>
+    <span class="gcount">11種（うち購入予定4）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-37.html" data-group="hot" data-search="cayenne カイエンパウダー kun 37 37 レッドペッパー 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 37 ・ 辛味</span>
+  <img src="images/kun-37.jpg" alt="カイエンパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">CAYENNE</span>
+    <span class="ja">カイエンパウダー</span>
+    <span class="role">辛さ専門。香りより刺激を足す</span>
+    <span class="badges"><span class="badge">KUN 37 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 強い <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+</a>
+<a class="card" href="kun-38.html" data-group="hot" data-search="black pepper ブラックペッパー kun 38 38 黒胡椒 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 38 ・ 辛味</span>
+  <img src="images/kun-38.jpg" alt="ブラックペッパー" loading="lazy">
+  <span class="cbody">
+    <span class="en">BLACK PEPPER</span>
+    <span class="ja">ブラックペッパー</span>
+    <span class="role">辛みと香りの万能選手。仕上げで輪郭を締める</span>
+    <span class="badges"><span class="badge">KUN 38 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-39.html" data-group="hot" data-search="white pepper ホワイトペッパー kun 39 39 白胡椒 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 39 ・ 辛味</span>
+  <img src="images/kun-39.jpg" alt="ホワイトペッパー" loading="lazy">
+  <span class="cbody">
+    <span class="en">WHITE PEPPER</span>
+    <span class="ja">ホワイトペッパー</span>
+    <span class="role">上品で鋭い辛み。色を付けたくない料理とスープの主役</span>
+    <span class="badges"><span class="badge">KUN 39 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-40.html" data-group="hot" data-search="sichuan pepper 花椒粉 kun 40 40 ホアジャオ 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 40 ・ 辛味</span>
+  <img src="images/kun-40.jpg" alt="花椒粉" loading="lazy">
+  <span class="cbody">
+    <span class="en">SICHUAN PEPPER</span>
+    <span class="ja">花椒粉</span>
+    <span class="role">舌が痺れる「麻」の担当。唐辛子の「辣」と対になる辛さ</span>
+    <span class="badges"><span class="badge">KUN 40 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 痺れる辛さ <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-41.html" data-group="hot" data-search="sansho 山椒 kun 41 41 和山椒 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 41 ・ 辛味</span>
+  <img src="images/kun-41.jpg" alt="山椒" loading="lazy">
+  <span class="cbody">
+    <span class="en">SANSHO</span>
+    <span class="ja">山椒</span>
+    <span class="role">日本の「痺れ」担当。柑橘系の爽やかな香りで料理の輪郭を締める</span>
+    <span class="badges"><span class="badge">KUN 41 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 痺れる辛さ <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-42.html" data-group="hot" data-search="chili powder チリパウダー kun 42 42  辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 42 ・ 辛味</span>
+  <img src="images/kun-42.jpg" alt="チリパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">CHILI POWDER</span>
+    <span class="ja">チリパウダー</span>
+    <span class="role">唐辛子にクミン等を合わせたメキシカン系の辛味ブレンド</span>
+    <span class="badges"><span class="badge">KUN 42 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-43.html" data-group="hot" data-search="dried chili 乾燥唐辛子 kun 43 43 鷹の爪 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 43 ・ 辛味</span>
+  <img src="images/kun-43.jpg" alt="乾燥唐辛子" loading="lazy">
+  <span class="cbody">
+    <span class="en">DRIED CHILI</span>
+    <span class="ja">乾燥唐辛子</span>
+    <span class="role">油に辛さを移すホール担当。種を除くと辛さが穏やかになる</span>
+    <span class="badges"><span class="badge">KUN 43 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ 強い <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+</a>
+<a class="card" href="kun-44.html" data-group="hot" data-search="cubeb カバブチーニ kun 44 44 キュベブ 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 44 ・ 辛味</span>
+  <img src="images/kun-44.jpg" alt="カバブチーニ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CUBEB</span>
+    <span class="ja">カバブチーニ</span>
+    <span class="role">キュベブ。尾のついた実が特徴の胡椒の仲間で、爽やかな刺激とほろ苦さがある</span>
+    <span class="badges"><span class="badge">KUN 44 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-45.html" data-group="hot" data-search="naga chili ナーガ唐辛子 kun 45 45 ナーガモリッチ 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 45 ・ 辛味</span>
+  <img src="images/kun-45.jpg" alt="ナーガ唐辛子" loading="lazy">
+  <span class="cbody">
+    <span class="en">NAGA CHILI</span>
+    <span class="ja">ナーガ唐辛子</span>
+    <span class="role">バングラデシュ原産の激辛唐辛子（ナーガモリッチ）。フルーティーな香りと強烈な辛さを持つ</span>
+    <span class="badges"><span class="badge">KUN 45 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ 強い <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+</a>
+<a class="card" href="kun-46.html" data-group="hot" data-search="makhwaen マックウェン kun 46 46  辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 46 ・ 辛味</span>
+  <img src="images/kun-46.jpg" alt="マックウェン" loading="lazy">
+  <span class="cbody">
+    <span class="en">MAKHWAEN</span>
+    <span class="ja">マックウェン</span>
+    <span class="role">タイ北部の山椒の仲間。柑橘と花椒を合わせたような、痺れと清涼感のある香り</span>
+    <span class="badges"><span class="badge">KUN 46 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ 痺れる辛さ <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-47.html" data-group="hot" data-search="long pepper ロングペッパー kun 47 47 ヒハツ 辛味">
+  <span class="band" style="background:rgb(158,46,36)">KUN 47 ・ 辛味</span>
+  <img src="images/kun-47.jpg" alt="ロングペッパー" loading="lazy">
+  <span class="cbody">
+    <span class="en">LONG PEPPER</span>
+    <span class="ja">ロングペッパー</span>
+    <span class="role">ヒハツ。胡椒の原種とも言われる細長い果穂で、甘みのある複雑な辛さが特徴</span>
+    <span class="badges"><span class="badge">KUN 47 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="color">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(172,118,30)"></span>
+    <h2>色</h2><span class="gen">COLOR</span>
+    <span class="gcount">5種（うち購入予定1）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-48.html" data-group="color" data-search="turmeric ターメリック kun 48 48 ウコン 色">
+  <span class="band" style="background:rgb(172,118,30)">KUN 48 ・ 色</span>
+  <img src="images/kun-48.jpg" alt="ターメリック" loading="lazy">
+  <span class="cbody">
+    <span class="en">TURMERIC</span>
+    <span class="ja">ターメリック</span>
+    <span class="role">色付けと土っぽい香り。カレーの黄色はこれ</span>
+    <span class="badges"><span class="badge">KUN 48 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-49.html" data-group="color" data-search="paprika パプリカパウダー kun 49 49 ピメントン（燻製） 色">
+  <span class="band" style="background:rgb(172,118,30)">KUN 49 ・ 色</span>
+  <img src="images/kun-49.jpg" alt="パプリカパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">PAPRIKA</span>
+    <span class="ja">パプリカパウダー</span>
+    <span class="role">赤い色と甘い香り。辛さではなく色と風味の担当</span>
+    <span class="badges"><span class="badge">KUN 49 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ ほぼなし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-50.html" data-group="color" data-search="saffron サフラン kun 50 50  色">
+  <span class="band" style="background:rgb(172,118,30)">KUN 50 ・ 色</span>
+  <img src="images/kun-50.jpg" alt="サフラン" loading="lazy">
+  <span class="cbody">
+    <span class="en">SAFFRON</span>
+    <span class="ja">サフラン</span>
+    <span class="role">黄金色と上品な香り。ご飯ものの格を上げる色・香り担当</span>
+    <span class="badges"><span class="badge">KUN 50 ラベル</span><span class="badge gold">大瓶</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-51.html" data-group="color" data-search="pink pepper ピンクペッパー kun 51 51  色">
+  <span class="band" style="background:rgb(172,118,30)">KUN 51 ・ 色</span>
+  <img src="images/kun-51.jpg" alt="ピンクペッパー" loading="lazy">
+  <span class="cbody">
+    <span class="en">PINK PEPPER</span>
+    <span class="ja">ピンクペッパー</span>
+    <span class="role">ピンクの彩りと甘く華やかな香り。仕上げの顔</span>
+    <span class="badges"><span class="badge">KUN 51 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-52.html" data-group="color" data-search="smoked paprika スモークパプリカ kun 52 52  色">
+  <span class="band" style="background:rgb(172,118,30)">KUN 52 ・ 色</span>
+  <img src="images/kun-52.jpg" alt="スモークパプリカ" loading="lazy">
+  <span class="cbody">
+    <span class="en">SMOKED PAPRIKA</span>
+    <span class="ja">スモークパプリカ</span>
+    <span class="role">燻製した赤唐辛子を挽いた粉末。スモーキーな香りと深い赤色が特徴</span>
+    <span class="badges"><span class="badge">KUN 52 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ ほぼなし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="sour">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(104,72,126)"></span>
+    <h2>酸味</h2><span class="gen">SOUR</span>
+    <span class="gcount">3種（うち購入予定2）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-53.html" data-group="sour" data-search="amchur マンゴーパウダー kun 53 53 アムチュール 酸味">
+  <span class="band" style="background:rgb(104,72,126)">KUN 53 ・ 酸味</span>
+  <img src="images/kun-53.jpg" alt="マンゴーパウダー" loading="lazy">
+  <span class="cbody">
+    <span class="en">AMCHUR</span>
+    <span class="ja">マンゴーパウダー</span>
+    <span class="role">酸味担当。味の調整・仕上げが基本で、レモンの代わりに粉で酸味を足せる</span>
+    <span class="badges"><span class="badge">KUN 53 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-54.html" data-group="sour" data-search="tamarind タマリンド kun 54 54  酸味">
+  <span class="band" style="background:rgb(104,72,126)">KUN 54 ・ 酸味</span>
+  <img src="images/kun-54.jpg" alt="タマリンド" loading="lazy">
+  <span class="cbody">
+    <span class="en">TAMARIND</span>
+    <span class="ja">タマリンド</span>
+    <span class="role">豆のさやの果肉を使う、甘酸っぱい酸味料。スパイスブック分で唯一未所持だったスパイス</span>
+    <span class="badges"><span class="badge">KUN 54 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-55.html" data-group="sour" data-search="sumac スマック kun 55 55  酸味">
+  <span class="band" style="background:rgb(104,72,126)">KUN 55 ・ 酸味</span>
+  <img src="images/kun-55.jpg" alt="スマック" loading="lazy">
+  <span class="cbody">
+    <span class="en">SUMAC</span>
+    <span class="ja">スマック</span>
+    <span class="role">中東の赤紫色の粉末スパイス。レモンのような爽やかな酸味がある</span>
+    <span class="badges"><span class="badge">KUN 55 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="herb">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(96,118,104)"></span>
+    <h2>ハーブ</h2><span class="gen">HERBS</span>
+    <span class="gcount">8種</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-56.html" data-group="herb" data-search="basil バジル kun 56 56  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 56 ・ ハーブ</span>
+  <img src="images/kun-56.jpg" alt="バジル" loading="lazy">
+  <span class="cbody">
+    <span class="en">BASIL</span>
+    <span class="ja">バジル</span>
+    <span class="role">甘く爽やかな香り。トマト料理とイタリアンの顔</span>
+    <span class="badges"><span class="badge">KUN 56 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-57.html" data-group="herb" data-search="oregano オレガノ kun 57 57  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 57 ・ ハーブ</span>
+  <img src="images/kun-57.jpg" alt="オレガノ" loading="lazy">
+  <span class="cbody">
+    <span class="en">OREGANO</span>
+    <span class="ja">オレガノ</span>
+    <span class="role">ほろ苦く力強い香り。トマトと豆料理の下支え</span>
+    <span class="badges"><span class="badge">KUN 57 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-58.html" data-group="herb" data-search="thyme タイム kun 58 58  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 58 ・ ハーブ</span>
+  <img src="images/kun-58.jpg" alt="タイム" loading="lazy">
+  <span class="cbody">
+    <span class="en">THYME</span>
+    <span class="ja">タイム</span>
+    <span class="role">清涼感のある香り。煮込みとローストの香りの芯</span>
+    <span class="badges"><span class="badge">KUN 58 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-59.html" data-group="herb" data-search="rosemary ローズマリー kun 59 59  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 59 ・ ハーブ</span>
+  <img src="images/kun-59.jpg" alt="ローズマリー" loading="lazy">
+  <span class="cbody">
+    <span class="en">ROSEMARY</span>
+    <span class="ja">ローズマリー</span>
+    <span class="role">松のような強い香り。肉とポテトのローストの主役</span>
+    <span class="badges"><span class="badge">KUN 59 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-60.html" data-group="herb" data-search="parsley パセリ kun 60 60  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 60 ・ ハーブ</span>
+  <img src="images/kun-60.jpg" alt="パセリ" loading="lazy">
+  <span class="cbody">
+    <span class="en">PARSLEY</span>
+    <span class="ja">パセリ</span>
+    <span class="role">仕上げの彩りと爽やかさ。重い料理の口直し役</span>
+    <span class="badges"><span class="badge">KUN 60 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-61.html" data-group="herb" data-search="coriander leaf パクチー（乾燥） kun 61 61  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 61 ・ ハーブ</span>
+  <img src="images/kun-61.jpg" alt="パクチー（乾燥）" loading="lazy">
+  <span class="cbody">
+    <span class="en">CORIANDER LEAF</span>
+    <span class="ja">パクチー（乾燥）</span>
+    <span class="role">エスニック料理の仕上げの香り。生がない時の常備役</span>
+    <span class="badges"><span class="badge">KUN 61 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-62.html" data-group="herb" data-search="sage セージ kun 62 62  ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 62 ・ ハーブ</span>
+  <img src="images/kun-62.jpg" alt="セージ" loading="lazy">
+  <span class="cbody">
+    <span class="en">SAGE</span>
+    <span class="ja">セージ</span>
+    <span class="role">ほろ苦く清涼な香り。脂の重さを切るハーブ</span>
+    <span class="badges"><span class="badge">KUN 62 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-63.html" data-group="herb" data-search="kasuri methi カスリメティ kun 63 63 カスーリーメティ ハーブ">
+  <span class="band" style="background:rgb(96,118,104)">KUN 63 ・ ハーブ</span>
+  <img src="images/kun-63.jpg" alt="カスリメティ" loading="lazy">
+  <span class="cbody">
+    <span class="en">KASURI METHI</span>
+    <span class="ja">カスリメティ</span>
+    <span class="role">仕上げの香り付け。カレーにほろ苦さと甘い香りの層を重ねる</span>
+    <span class="badges"><span class="badge">KUN 63 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+<section class="group-section" data-section="blend">
+  <div class="group-head">
+    <span class="gdot" style="background:rgb(62,58,66)"></span>
+    <h2>ブレンド</h2><span class="gen">BLENDS</span>
+    <span class="gcount">7種（うち購入予定2）</span>
+  </div>
+  <div class="grid">
+<a class="card" href="kun-64.html" data-group="blend" data-search="garam masala ガラムマサラ kun 64 64  ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 64 ・ ブレンド</span>
+  <img src="images/kun-64.jpg" alt="ガラムマサラ" loading="lazy">
+  <span class="cbody">
+    <span class="en">GARAM MASALA</span>
+    <span class="ja">ガラムマサラ</span>
+    <span class="role">カレーの仕上げに香りの層を重ねる、自家製ブレンド</span>
+    <span class="badges"><span class="badge">KUN 64 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-65.html" data-group="blend" data-search="panch phoron パンチフォロン kun 65 65  ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 65 ・ ブレンド</span>
+  <img src="images/kun-65.jpg" alt="パンチフォロン" loading="lazy">
+  <span class="cbody">
+    <span class="en">PANCH PHORON</span>
+    <span class="ja">パンチフォロン</span>
+    <span class="role">ベンガル料理のテンパリング専用、5種の種のブレンド</span>
+    <span class="badges"><span class="badge">KUN 65 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-66.html" data-group="blend" data-search="shichimi togarashi オリジナル七味唐辛子 kun 66 66  ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 66 ・ ブレンド</span>
+  <img src="images/kun-66.jpg" alt="オリジナル七味唐辛子" loading="lazy">
+  <span class="cbody">
+    <span class="en">SHICHIMI TOGARASHI</span>
+    <span class="ja">オリジナル七味唐辛子</span>
+    <span class="role">和食の仕上げの万能ブレンド。辛さ・痺れ・香りをひと振りで足せる</span>
+    <span class="badges"><span class="badge">KUN 66 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 中くらい <span class="dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-67.html" data-group="blend" data-search="five spice powder 五香粉（ごこうふん） kun 67 67 ファイブスパイスパウダー。中国語でウーシャンフェン（五香粉、wǔxiāngfěn） ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 67 ・ ブレンド</span>
+  <img src="images/kun-67.jpg" alt="五香粉（ごこうふん）" loading="lazy">
+  <span class="cbody">
+    <span class="en">FIVE SPICE POWDER</span>
+    <span class="ja">五香粉（ごこうふん）</span>
+    <span class="role">中国の代表的なミックススパイス。肉料理に甘い香りと深み、軽い痺れをまとめて付ける</span>
+    <span class="badges"><span class="badge">KUN 67 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い（花椒の軽い痺れ） <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-68.html" data-group="blend" data-search="chaat masala チャートマサラ kun 68 68 インドの屋台料理「チャート」にかける、酸味と塩気が特徴の仕上げ用ミックススパイス。自家製ブレンド（手作り） ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 68 ・ ブレンド</span>
+  <img src="images/kun-68.jpg" alt="チャートマサラ" loading="lazy">
+  <span class="cbody">
+    <span class="en">CHAAT MASALA</span>
+    <span class="ja">チャートマサラ</span>
+    <span class="role">インドの屋台料理「チャート」にかける、酸味と塩気が特徴の仕上げ用ミックススパイス。自家製ブレンド（手作り）</span>
+    <span class="badges"><span class="badge">KUN 68 ラベル</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-69.html" data-group="blend" data-search="zaatar ザアタル kun 69 69  ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 69 ・ ブレンド</span>
+  <img src="images/kun-69.jpg" alt="ザアタル" loading="lazy">
+  <span class="cbody">
+    <span class="en">ZAATAR</span>
+    <span class="ja">ザアタル</span>
+    <span class="role">タイムとスマックと白ごまの中東ブレンド。爽やかな酸味と香ばしさが特徴</span>
+    <span class="badges"><span class="badge">KUN 69 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+</a>
+<a class="card" href="kun-70.html" data-group="blend" data-search="baharat バハラット kun 70 70  ブレンド">
+  <span class="band" style="background:rgb(62,58,66)">KUN 70 ・ ブレンド</span>
+  <img src="images/kun-70.jpg" alt="バハラット" loading="lazy">
+  <span class="cbody">
+    <span class="en">BAHARAT</span>
+    <span class="ja">バハラット</span>
+    <span class="role">中東の混合スパイス。黒胡椒・シナモン・クローブ・カルダモンなどが入り、甘く温かい香りがする</span>
+    <span class="badges"><span class="badge">KUN 70 ラベル</span><span class="badge gold">購入予定</span></span>
+  </span>
+  <span class="cfoot">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+</a>
+  </div>
+</section>
+    <p class="no-results" id="noResults">見つかりませんでした。検索のことばやグループを変えてみてください。</p>
+  </main>
+</div>
+<footer class="site-footer">KUN SPICE スパイス図鑑 ― 詳細データはスパイスブック Vol.1〜3（No.1〜28）より／番号・グループは KUN SPICE 番号表（2026-11-29改訂・分類順＋欠番方式）より</footer>
+<script>
+(function () {
+  var VALID = {"01":1,"02":1,"03":1,"04":1,"05":1,"06":1,"07":1,"08":1,"09":1,"10":1,"11":1,"12":1,"13":1,"14":1,"15":1,"16":1,"17":1,"18":1,"19":1,"20":1,"21":1,"22":1,"23":1,"24":1,"25":1,"26":1,"27":1,"28":1,"29":1,"30":1,"31":1,"32":1,"33":1,"34":1,"35":1,"36":1,"37":1,"38":1,"39":1,"40":1,"41":1,"42":1,"43":1,"44":1,"45":1,"46":1,"47":1,"48":1,"49":1,"50":1,"51":1,"52":1,"53":1,"54":1,"55":1,"56":1,"57":1,"58":1,"59":1,"60":1,"61":1,"62":1,"63":1,"64":1,"65":1,"66":1,"67":1,"68":1,"69":1,"70":1};
+  var query = '', group = '';
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.group-section'));
+  var noResults = document.getElementById('noResults');
+
+  function apply() {
+    var anyVisible = false;
+    cards.forEach(function (c) {
+      var okGroup = !group || c.getAttribute('data-group') === group;
+      var okQuery = !query || c.getAttribute('data-search').indexOf(query) !== -1;
+      var show = okGroup && okQuery;
+      c.style.display = show ? '' : 'none';
+      if (show) anyVisible = true;
+    });
+    sections.forEach(function (sec) {
+      var any = Array.prototype.some.call(sec.querySelectorAll('.card'), function (c) {
+        return c.style.display !== 'none';
+      });
+      sec.style.display = any ? '' : 'none';
+    });
+    noResults.style.display = anyVisible ? 'none' : 'block';
+  }
+
+  function parseNum(raw) {
+    if (!raw) return null;
+    var t = String(raw).trim().toLowerCase().replace(/^kun/, '').replace(/^[\s=\-]/, '');
+    var m = t.match(/^(\d{1,2})(?:-[hp])?$/);
+    if (!m) return null;
+    var id = ('0' + m[1]).slice(-2);
+    return VALID[id] ? id : null;
+  }
+
+  var searchBox = document.getElementById('searchBox');
+  searchBox.addEventListener('input', function () {
+    query = searchBox.value.trim().toLowerCase();
+    apply();
+  });
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var id = parseNum(searchBox.value);
+    if (id) location.href = 'kun-' + id + '.html';
+  });
+
+  var numBox = document.getElementById('numBox');
+  var numMsg = document.getElementById('numMsg');
+  document.getElementById('numForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var id = parseNum(numBox.value);
+    if (id) {
+      numMsg.textContent = '';
+      location.href = 'kun-' + id + '.html';
+    } else {
+      numMsg.textContent = '番号が見つかりませんでした';
+      numBox.setAttribute('aria-invalid', 'true');
+    }
+  });
+
+  document.getElementById('groupChips').addEventListener('click', function (e) {
+    var btn = e.target.closest('.gchip');
+    if (!btn) return;
+    group = btn.getAttribute('data-filter');
+    Array.prototype.forEach.call(this.querySelectorAll('.gchip'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    apply();
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUN 25 オールスパイス（ALLSPICE） | KUN SPICE スパイス図鑑</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <article class="detail">
+    <img src="images/kun-25.jpg" alt="オールスパイス">
+    <div class="dbody">
+      <div class="plate">
+        <span class="code" id="plateCode" style="background:rgb(122,44,54)">KUN 25-H</span>
+        <span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">甘い香り</span><span class="badge">ホール・粉</span>
+        <span class="heat">辛さ 弱い <span class="dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+      </div>
+      <h2 class="en-title">ALLSPICE</h2>
+      <div class="ja-title">オールスパイス</div>
+      <div class="alias">別名：ピメント</div>
+      <div class="form-switch" id="formSwitch"><button type="button" data-code="KUN 25-H" data-big="0" aria-pressed="true">KUN 25-H（ホール）</button><button type="button" data-code="KUN 25-P" data-big="0" aria-pressed="false">KUN 25-P（パウダー）</button></div>
+      <table class="spec">
+<tr><th>別名</th><td>ピメント</td></tr><tr><th>形態</th><td>ホール・粉</td></tr><tr><th>順番</th><td>煮込み・中盤</td></tr><tr><th>炒る目安</th><td>ホールは油で20秒ほど（粉は中盤に加える）</td></tr><tr><th>量の目安</th><td>小さじ1/2</td></tr><tr><th>保存</th><td>約1年（ホール）</td></tr><tr><th>辛さ</th><td>弱い</td></tr>
+      </table>
+<div class="field"><h3>役割</h3><p>シナモン・クローブ・ナツメグを合わせたような複合の香りを1つで</p></div>
+<div class="field"><h3>特徴</h3><p>複数スパイスの雰囲気を1粒で出せる。ジャマイカ原産</p></div>
+<div class="field"><h3>使い方</h3><p>ジャークチキン、煮込み、ミートボール、焼き菓子</p></div>
+<div class="field"><h3>相性のいいスパイス</h3><p>シナモン、クローブ、ナツメグ（重ねる時は少量で）</p></div>
+<div class="field"><h3>相性の悪いスパイス</h3><p>繊細な料理では主張が強すぎることがある</p></div>
+<div class="field"><h3>似ているスパイス</h3><p>クローブ（香りの中心がクローブ系。オールスパイスの方が丸く穏やか）</p></div>
+<div class="field"><h3>自家ブレンド</h3><p>バクテーのアレンジ（深み足しに）</p></div>
+<div class="field"><h3 class="warn">注意点</h3><p>粉は香りが飛びやすい。ホールを買って使う時に砕くのが理想</p></div>
+
+      <div class="recipes"><h3>使うレシピ（KUN's Kitchen）</h3><div class="rlist"><span class="rchip">スウェーデンミートボール</span><span class="rchip">ジャンバラヤ</span></div></div>
+    </div>
+  </article>
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <nav class="prev-next"><a class="prev" href="kun-24.html"><span class="dir">← 前のスパイス</span>KUN 24 クローブ</a><a class="next" href="kun-26.html"><span class="dir">次のスパイス →</span>KUN 26 フェンネルシード</a></nav>
+</div>
+<footer class="site-footer">KUN SPICE スパイス図鑑 ― 詳細データはスパイスブック Vol.1〜3（No.1〜28）より／番号・グループは KUN SPICE 番号表（2026-11-29改訂・分類順＋欠番方式）より</footer>
+<script>
+(function () {
+  var plate = document.getElementById('plateCode');
+  var bigBadge = document.getElementById('bigBadge');
+  var sw = document.getElementById('formSwitch');
+  sw.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    plate.textContent = btn.getAttribute('data-code');
+    if (bigBadge) bigBadge.style.display = btn.getAttribute('data-big') === '1' ? '' : 'none';
+    Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+  });
+  var first = sw.querySelector('button');
+  if (bigBadge && first) bigBadge.style.display = first.getAttribute('data-big') === '1' ? '' : 'none';
+})();
+</script>
+</body>
+</html>

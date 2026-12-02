@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUN 26 フェンネルシード（FENNEL） | KUN SPICE スパイス図鑑</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <article class="detail">
+    <img src="images/kun-26.jpg" alt="フェンネルシード">
+    <div class="dbody">
+      <div class="plate">
+        <span class="code" id="plateCode" style="background:rgb(122,44,54)">KUN 26-H</span>
+        <span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">甘い香り</span><span class="badge">シード・粉</span>
+        <span class="heat">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+      </div>
+      <h2 class="en-title">FENNEL</h2>
+      <div class="ja-title">フェンネルシード</div>
+      <div class="alias">別名：ウイキョウ</div>
+      <div class="form-switch" id="formSwitch"><button type="button" data-code="KUN 26-H" data-big="0" aria-pressed="true">KUN 26-H（ホール）</button><button type="button" data-code="KUN 26-P" data-big="0" aria-pressed="false">KUN 26-P（パウダー）</button></div>
+      <table class="spec">
+<tr><th>別名</th><td>ウイキョウ</td></tr><tr><th>形態</th><td>シード・粉</td></tr><tr><th>順番</th><td>シードはテンパリング（序盤）／粉は中盤〜仕上げ</td></tr><tr><th>炒る目安</th><td>シードは油で20〜30秒（粉は油で炒らない）</td></tr><tr><th>量の目安</th><td>小さじ1/2〜1</td></tr><tr><th>保存</th><td>約1年</td></tr><tr><th>辛さ</th><td>なし</td></tr>
+      </table>
+<div class="field"><h3>役割</h3><p>甘く清涼感のある香り。重い料理を軽くする</p></div>
+<div class="field"><h3>特徴</h3><p>シードは噛むと甘い。食後の口直しに食べる習慣もあるスパイス。粉は水分と一緒に加えて使う</p></div>
+<div class="field"><h3>使い方</h3><p>シードはテンパリングやパンチフォロンに。粉は魚料理やソーセージ、トマト煮込みの味を整えるのに</p></div>
+<div class="field"><h3>相性のいいスパイス</h3><p>コリアンダー、クミン、マスタードシード</p></div>
+<div class="field"><h3>相性の悪いスパイス</h3><p>特になし</p></div>
+<div class="field"><h3>似ているスパイス</h3><p>スターアニス（同じアニス系の甘さ。フェンネルの方が軽く爽やかで、炒め物向き）</p></div>
+<div class="field"><h3>自家ブレンド</h3><p>パンチフォロン、バクテーVol.3（スパイス袋）</p></div>
+<div class="field"><h3 class="warn">注意点</h3><p>甘さが前に出るので、辛口にしたい料理では量を控えめに</p></div>
+
+      <div class="recipes"><h3>使うレシピ（KUN's Kitchen）</h3><div class="rlist"><span class="rchip">パンチフォロン</span><span class="rchip">バクテー</span><span class="rchip">アクアパッツァ</span></div></div>
+    </div>
+  </article>
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <nav class="prev-next"><a class="prev" href="kun-25.html"><span class="dir">← 前のスパイス</span>KUN 25 オールスパイス</a><a class="next" href="kun-27.html"><span class="dir">次のスパイス →</span>KUN 27 メース</a></nav>
+</div>
+<footer class="site-footer">KUN SPICE スパイス図鑑 ― 詳細データはスパイスブック Vol.1〜3（No.1〜28）より／番号・グループは KUN SPICE 番号表（2026-11-29改訂・分類順＋欠番方式）より</footer>
+<script>
+(function () {
+  var plate = document.getElementById('plateCode');
+  var bigBadge = document.getElementById('bigBadge');
+  var sw = document.getElementById('formSwitch');
+  sw.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    plate.textContent = btn.getAttribute('data-code');
+    if (bigBadge) bigBadge.style.display = btn.getAttribute('data-big') === '1' ? '' : 'none';
+    Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+  });
+  var first = sw.querySelector('button');
+  if (bigBadge && first) bigBadge.style.display = first.getAttribute('data-big') === '1' ? '' : 'none';
+})();
+</script>
+</body>
+</html>

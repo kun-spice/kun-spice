@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUN 27 メース（MACE） | KUN SPICE スパイス図鑑</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <article class="detail">
+    <img src="images/kun-27.jpg" alt="メース">
+    <div class="dbody">
+      <div class="plate">
+        <span class="code" id="plateCode" style="background:rgb(122,44,54)">KUN 27-H</span>
+        <span class="badge solid" style="background:rgb(122,44,54);color:#fff;border-color:transparent">甘い香り</span><span class="badge">ブレード・パウダー</span>
+        <span class="heat">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+      </div>
+      <h2 class="en-title">MACE</h2>
+      <div class="ja-title">メース</div>
+      <div class="alias">別名：メイス</div>
+      <div class="form-switch" id="formSwitch"><button type="button" data-code="KUN 27-H" data-big="0" aria-pressed="true">KUN 27-H（ホール）</button><button type="button" data-code="KUN 27-P" data-big="0" aria-pressed="false">KUN 27-P（パウダー）</button></div>
+      <table class="spec">
+<tr><th>別名</th><td>メイス</td></tr><tr><th>形態</th><td>ブレード・パウダー</td></tr><tr><th>順番</th><td>ブレードは煮込みの終盤／パウダーは仕上げ</td></tr><tr><th>炒る目安</th><td>炒らない（どちらも仕上げ使いで、油で開かせない）</td></tr><tr><th>量の目安</th><td>小さじ1/4〜1/2</td></tr><tr><th>保存</th><td>パウダーは約半年</td></tr><tr><th>辛さ</th><td>なし</td></tr>
+      </table>
+<div class="field"><h3>役割</h3><p>ナツメグより繊細で華やかな香り役。乳製品と好相性</p></div>
+<div class="field"><h3>特徴</h3><p>ナツメグの実を包むレース状の仮種皮。乾燥すると橙褐色になる</p></div>
+<div class="field"><h3>使い方</h3><p>ブレードはベシャメルや煮込みの終盤に入れて香りを移す。パウダーはソーセージ、ポテト料理、ビリヤニの仕上げに振って、香りと味を整える</p></div>
+<div class="field"><h3>相性のいいスパイス</h3><p>ナツメグ、グリーンカルダモン、シナモン</p></div>
+<div class="field"><h3>相性の悪いスパイス</h3><p>多いと香りが勝ちすぎる。少量で使う</p></div>
+<div class="field"><h3>似ているスパイス</h3><p>ナツメグ（同じ実。メースは仮種皮で、軽やかで華やかな香り）</p></div>
+<div class="field"><h3>自家ブレンド</h3><p>ビリヤニスパイスC、ガラムマサラ</p></div>
+<div class="field"><h3 class="warn">注意点</h3><p>加熱しすぎると香りが飛ぶ。終盤に入れる</p></div>
+
+      <div class="recipes"><h3>使うレシピ（KUN's Kitchen）</h3><div class="rlist"><span class="rchip">チキンビリヤニ</span><span class="rchip">ガラムマサラ</span></div></div>
+    </div>
+  </article>
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <nav class="prev-next"><a class="prev" href="kun-26.html"><span class="dir">← 前のスパイス</span>KUN 26 フェンネルシード</a><a class="next" href="kun-28.html"><span class="dir">次のスパイス →</span>KUN 28 ナツメグ</a></nav>
+</div>
+<footer class="site-footer">KUN SPICE スパイス図鑑 ― 詳細データはスパイスブック Vol.1〜3（No.1〜28）より／番号・グループは KUN SPICE 番号表（2026-11-29改訂・分類順＋欠番方式）より</footer>
+<script>
+(function () {
+  var plate = document.getElementById('plateCode');
+  var bigBadge = document.getElementById('bigBadge');
+  var sw = document.getElementById('formSwitch');
+  sw.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    plate.textContent = btn.getAttribute('data-code');
+    if (bigBadge) bigBadge.style.display = btn.getAttribute('data-big') === '1' ? '' : 'none';
+    Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+  });
+  var first = sw.querySelector('button');
+  if (bigBadge && first) bigBadge.style.display = first.getAttribute('data-big') === '1' ? '' : 'none';
+})();
+</script>
+</body>
+</html>

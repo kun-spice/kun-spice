@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KUN 01 クミン（CUMIN） | KUN SPICE スパイス図鑑</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <article class="detail">
+    <img src="images/kun-01.jpg" alt="クミン">
+    <div class="dbody">
+      <div class="plate">
+        <span class="code" id="plateCode" style="background:rgb(90,58,38)">KUN 01-H</span>
+        <span class="badge solid" style="background:rgb(90,58,38);color:#fff;border-color:transparent">ベース</span><span class="badge">シード・粉</span>
+        <span class="heat">辛さ なし <span class="dots"><i class=""></i><i class=""></i><i class=""></i></span></span>
+      </div>
+      <h2 class="en-title">CUMIN</h2>
+      <div class="ja-title">クミン</div>
+      <div class="alias">別名：ジーラ</div>
+      <div class="form-switch" id="formSwitch"><button type="button" data-code="KUN 01-H" data-big="0" aria-pressed="true">KUN 01-H（ホール）</button><button type="button" data-code="KUN 01-P" data-big="0" aria-pressed="false">KUN 01-P（パウダー）</button></div>
+      <table class="spec">
+<tr><th>別名</th><td>ジーラ</td></tr><tr><th>形態</th><td>シード・粉</td></tr><tr><th>順番</th><td>シードはテンパリング（序盤）／粉は中盤〜仕上げ</td></tr><tr><th>炒る目安</th><td>シードは油で30秒ほど（粉は油で炒らない）</td></tr><tr><th>量の目安</th><td>小さじ1（カレー）</td></tr><tr><th>保存</th><td>約1年（シード）</td></tr><tr><th>辛さ</th><td>なし</td></tr>
+      </table>
+<div class="field"><h3>役割</h3><p>カレーの香りの軸。土っぽい香ばしさで全体を引き締める</p></div>
+<div class="field"><h3>特徴</h3><p>シードは油で熱すると香りが一気に立つ。粉は焦げやすいので、水分が入ってから加えて味と香りを整えるのが基本</p></div>
+<div class="field"><h3>使い方</h3><p>シードはテンパリングや炒め物に。粉はカレーや煮込みの味の調整に。クミンライス、豆料理にも。肉にも野菜にも合う万能型</p></div>
+<div class="field"><h3>相性のいいスパイス</h3><p>コリアンダー、ターメリック、マスタードシード</p></div>
+<div class="field"><h3>相性の悪いスパイス</h3><p>特になし。穏やかで合わせやすい</p></div>
+<div class="field"><h3>似ているスパイス</h3><p>キャラウェイ（同じセリ科の種で香りが近い。クミンの方が土っぽく強い）</p></div>
+<div class="field"><h3>自家ブレンド</h3><p>スパイスカレーベース、ガラムマサラ、パンチフォロン</p></div>
+<div class="field"><h3 class="warn">注意点</h3><p>シードは炒めすぎると苦くなる。はじけ始めたらすぐ次の材料を入れる。粉を熱い油に直接入れると焦げるので、火を止めてからか水分と一緒に加える</p></div>
+
+      <div class="recipes"><h3>使うレシピ（KUN's Kitchen）</h3><div class="rlist"><span class="rchip">スパイスカレーベース</span><span class="rchip">キーマカレー</span><span class="rchip">ガラムマサラ</span><span class="rchip">パンチフォロン</span></div></div>
+    </div>
+  </article>
+  <a class="back-link" href="index.html">← 図鑑一覧へ戻る</a>
+  <nav class="prev-next"><span></span><a class="next" href="kun-02.html"><span class="dir">次のスパイス →</span>KUN 02 コリアンダーシード</a></nav>
+</div>
+<footer class="site-footer">KUN SPICE スパイス図鑑 ― 詳細データはスパイスブック Vol.1〜3（No.1〜28）より／番号・グループは KUN SPICE 番号表（2026-11-29改訂・分類順＋欠番方式）より</footer>
+<script>
+(function () {
+  var plate = document.getElementById('plateCode');
+  var bigBadge = document.getElementById('bigBadge');
+  var sw = document.getElementById('formSwitch');
+  sw.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    plate.textContent = btn.getAttribute('data-code');
+    if (bigBadge) bigBadge.style.display = btn.getAttribute('data-big') === '1' ? '' : 'none';
+    Array.prototype.forEach.call(sw.querySelectorAll('button'), function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+  });
+  var first = sw.querySelector('button');
+  if (bigBadge && first) bigBadge.style.display = first.getAttribute('data-big') === '1' ? '' : 'none';
+})();
+</script>
+</body>
+</html>
